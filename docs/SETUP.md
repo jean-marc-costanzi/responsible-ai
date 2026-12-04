@@ -12,26 +12,22 @@ We will use **GitHub Codespaces** as the workshop computing environment, and a c
 
 - Create a [GitHub account](https://github.com/) if you do not already have one.
 - Follow [Workshop template instructions](https://github.com/datngu/workshop-template) to create **your own repository** from the template, create a Codespace, and check that its tools work. The template guide also explains how to configure Cline in the Codespace.
-- Configure Git or GitHub Desktop on your laptop for your GitHub account. Clone your own workshop repository locally and check that you can commit and push a small change. Ask for help during the setup session if you need it. Keep API keys private: do not share them or put them in files committed to Git.
+- To check basic Python and R functionality, open a terminal in the Codespace at the root of your own repository and run:
+    ```sh
+    python OBiWoW-2026-responsible-ai/scripts/check_python.py
+    Rscript OBiWoW-2026-responsible-ai/scripts/check_r.R
+    ```
+  Both scripts should print a success message; ask the organizers for help if either fails.
 
-**Two repositories:** The repository you create from the template belongs to you: clone this repository to your laptop and use it to save your work. Inside your Codespace, the `OBiWoW-2026-responsible-ai/` folder is a separate clone of the organizers' workshop materials. Keep your own work outside that folder, so you can commit it to your own repository and pull updates to the materials separately.
-
-To check basic Python and R functionality, open a terminal in the Codespace at the root of your own repository and run:
-
-```sh
-python OBiWoW-2026-responsible-ai/scripts/check_python.py
-Rscript OBiWoW-2026-responsible-ai/scripts/check_r.R
-```
-
-Each script prints a success message when it finishes. They analyse a few fictional values and make a temporary plot; they do not need the workshop data. If either command fails or a script is missing, check the template's troubleshooting instructions or ask the organizers for help. If the organizers have announced an update, pull the materials first as described in the template guide.
+Clone your own template-based repository to your laptop; the `OBiWoW-2026-responsible-ai` folder in Codespaces contains the organizers' materials. Keep your own work outside that folder.
 
 ## Set up your local environment
 
 - Install [Visual Studio Code (VS Code)](https://code.visualstudio.com/) on your laptop
 
-- Install the Cline extension in **VS Code on your laptop**. For GPT UiO, follow [UiO's API setup guidance](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/api-nokler-gjennom-gpt-uio.html): select the OpenAI Compatible provider, set the base URL to `https://gpt.uio.no/api/v1`, enter your personal API key, and select an available model. Test it with a short question. Setting up the extension in a Codespace does not necessarily configure the extension on your laptop, so check both.
+- Install Cline, or the extension for your chosen coding agent, in **VS Code on your laptop**. For Cline with GPT UiO, follow [UiO's API setup guidance](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/api-nokler-gjennom-gpt-uio.html): select the OpenAI Compatible provider, set the base URL to `https://gpt.uio.no/api/v1`, enter your personal API key, and select an available model. Test it with a short question. Setting up the extension in a Codespace does not necessarily configure the extension on your laptop, so check both. Keep API keys private; do not share them or commit them to Git.
 
-- On macOS or Linux, install [Git](https://git-scm.com/) if needed; on Windows, install [GitHub Desktop](https://desktop.github.com/). You will configure Git or GitHub Desktop to access your GitHub account.
+- On macOS or Linux, install [Git](https://git-scm.com/) if needed; on Windows, install [GitHub Desktop](https://desktop.github.com/). Configure it to access your GitHub account, clone your own repository locally, and check that you can commit and push a small change. Ask for help during the setup session if needed.
 
 ## If you do not have a GPT UiO API key
 
@@ -42,7 +38,7 @@ Two free options to try are:
 - **Cline with a free model:** choose the Cline provider and look for a model marked `FREE` in its model selector. Availability and usage limits can change; see [Cline's free options](https://docs.cline.bot/core-workflows/task-management).
 - **GitHub Copilot Free:** activate [Copilot Free](https://github.com/features/copilot/plans) on your GitHub account and install the GitHub Copilot extension in VS Code. It provides limited chat and agent usage; the interface differs from Cline, and the template does not currently preinstall the Copilot extension.
 
-Test your chosen alternative before the workshop. Free usage may be limited, and we cannot guarantee that a particular free model or allowance will cover the full day. If you cannot arrange a working option, contact the organizers or ask for help at the setup session. Use only the public and synthetic workshop data, and follow your institution's rules for any other data.
+Test your chosen alternative before the workshop. Free usage may be limited.
 
 ## Checklist after the setup session
 
@@ -54,4 +50,4 @@ Test your chosen alternative before the workshop. Free usage may be limited, and
 - [ ] I have VS Code on my laptop, with Cline configured and tested with GPT UiO **or** my chosen alternative coding agent configured and tested locally.
 - [ ] Git or GitHub Desktop on my laptop is configured to access my GitHub account; I have cloned my repository and tested a commit and push.
 - [ ] I can use my chosen coding agent in the Codespace as well, or have asked the organizers for help with an alternative.
-- [ ] After testing, I stoped my Codespace as explained in the template guide so it does not continue using my free quota.
+- [ ] After testing, I stopped my Codespace as explained in the template guide so it does not continue using my free quota.
