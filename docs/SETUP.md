@@ -2,10 +2,56 @@
 
 Join us on **Friday 4 December 2026, 14:00–15:30, on Zoom** for help setting up the tools needed for the workshop. The session is open to everyone registered for the main workshop; the Zoom link will be provided to registered participants.
 
+We will use **GitHub Codespaces** as the workshop computing environment, and a coding agent in VS Code on your laptop for part of the workshop. The setup session is an opportunity to get both working and ask for help.
+
 ## Prerequisites
 
-- Access to a coding agent. For UiO staff and students, the suggested setup is VS Code with the Cline extension connected to GPT UiO. Request a personal API key in advance using the [UiO instructions](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/bestilling-av-tilgang-til-gpt-uio-api.html). Install Cline in your local VS Code and follow [UiO's API setup guidance](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/api-nokler-gjennom-gpt-uio.html): select the OpenAI Compatible provider, set the base URL to `https://gpt.uio.no/api/v1`, enter your personal key, and select an available model. Keep the key private; do not share it or commit it to Git. Participants from other institutions should follow their institution's guidance and arrange access to a coding agent.
-- [VS Code](https://code.visualstudio.com/) installed on your laptop.
-- A [GitHub account](https://github.com/). Create one if you do not already have one.
-- On macOS or Linux, ensure that [Git](https://git-scm.com/) is installed; on Windows, install [GitHub Desktop](https://desktop.github.com/). Configure it for your GitHub account so that you can clone and push to your repository.
-- We are considering GitHub Codespaces for the workshop environment; see [workshop template](https://github.com/datngu/workshop-template) for an example setup. Further setup instructions, including how to create your workshop repository and configure the coding agent, will be provided before the workshop.
+- Arrange access to a coding agent. UiO staff and students can request a personal GPT UiO API key in advance using the [UiO instructions](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/bestilling-av-tilgang-til-gpt-uio-api.html). If you do not have one, see the alternatives below.
+
+## Set up your Codespaces environment
+
+- Create a [GitHub account](https://github.com/) if you do not already have one.
+- Follow [Workshop template instructions](https://github.com/datngu/workshop-template) to create **your own repository** from the template, create a Codespace, and check that its tools work. The template guide also explains how to configure Cline in the Codespace.
+- Configure Git or GitHub Desktop on your laptop for your GitHub account. Clone your own workshop repository locally and check that you can commit and push a small change. Ask for help during the setup session if you need it. Keep API keys private: do not share them or put them in files committed to Git.
+
+**Two repositories:** The repository you create from the template belongs to you: clone this repository to your laptop and use it to save your work. Inside your Codespace, the `OBiWoW-2026-responsible-ai/` folder is a separate clone of the organizers' workshop materials. Keep your own work outside that folder, so you can commit it to your own repository and pull updates to the materials separately.
+
+To check basic Python and R functionality, open a terminal in the Codespace at the root of your own repository and run:
+
+```sh
+python OBiWoW-2026-responsible-ai/scripts/check_python.py
+Rscript OBiWoW-2026-responsible-ai/scripts/check_r.R
+```
+
+Each script prints a success message when it finishes. They analyse a few fictional values and make a temporary plot; they do not need the workshop data. If either command fails or a script is missing, check the template's troubleshooting instructions or ask the organizers for help. If the organizers have announced an update, pull the materials first as described in the template guide.
+
+## Set up your local environment
+
+- Install [Visual Studio Code (VS Code)](https://code.visualstudio.com/) on your laptop
+
+- Install the Cline extension in **VS Code on your laptop**. For GPT UiO, follow [UiO's API setup guidance](https://www.uio.no/tjenester/it/ki/gpt-uio/hjelp/api/api-nokler-gjennom-gpt-uio.html): select the OpenAI Compatible provider, set the base URL to `https://gpt.uio.no/api/v1`, enter your personal API key, and select an available model. Test it with a short question. Setting up the extension in a Codespace does not necessarily configure the extension on your laptop, so check both.
+
+- On macOS or Linux, install [Git](https://git-scm.com/) if needed; on Windows, install [GitHub Desktop](https://desktop.github.com/). You will configure Git or GitHub Desktop to access your GitHub account.
+
+## If you do not have a GPT UiO API key
+
+You can use a coding agent available through your own institution or an account you already have, subject to your institution's guidance. Check that it works both for the local part of the workshop and in your Codespace.
+
+Two free options to try are:
+
+- **Cline with a free model:** choose the Cline provider and look for a model marked `FREE` in its model selector. Availability and usage limits can change; see [Cline's free options](https://docs.cline.bot/core-workflows/task-management).
+- **GitHub Copilot Free:** activate [Copilot Free](https://github.com/features/copilot/plans) on your GitHub account and install the GitHub Copilot extension in VS Code. It provides limited chat and agent usage; the interface differs from Cline, and the template does not currently preinstall the Copilot extension.
+
+Test your chosen alternative before the workshop. Free usage may be limited, and we cannot guarantee that a particular free model or allowance will cover the full day. If you cannot arrange a working option, contact the organizers or ask for help at the setup session. Use only the public and synthetic workshop data, and follow your institution's rules for any other data.
+
+## Checklist after the setup session
+
+- [ ] I have a GitHub account.
+- [ ] I have created my own repository from [workshop template](https://github.com/datngu/workshop-template).
+- [ ] I have created a Codespace for that repository and checked its environment as described in the template instructions.
+- [ ] I have run both the Python and R check scripts in the Codespace and seen their success messages.
+- [ ] I have a GPT UiO API key **or** another working coding-agent option, including a free option if appropriate.
+- [ ] I have VS Code on my laptop, with Cline configured and tested with GPT UiO **or** my chosen alternative coding agent configured and tested locally.
+- [ ] Git or GitHub Desktop on my laptop is configured to access my GitHub account; I have cloned my repository and tested a commit and push.
+- [ ] I can use my chosen coding agent in the Codespace as well, or have asked the organizers for help with an alternative.
+- [ ] After testing, I stoped my Codespace as explained in the template guide so it does not continue using my free quota.

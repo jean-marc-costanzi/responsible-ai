@@ -8,5 +8,5 @@ See [About the workshop](docs/ABOUT.md) for workshop description, and register [
 
 ## Key dates
 
-- **Pre-workshop setup session:** Friday 4 December 2026, 14:00–15:00, on Zoom. Open to everyone registered for the main workshop. See the [setup guide](docs/SETUP.md) for preparation and updates.
+- **Pre-workshop setup session:** Friday 4 December 2026, 14:00–15:30, on Zoom. Open to everyone registered for the main workshop. See the [setup guide](docs/SETUP.md) for preparation and updates.
 - **Workshop:** Friday 11 December 2026, 09:00–16:00.
