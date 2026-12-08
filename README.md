@@ -1,4 +1,4 @@
-# AI coding agent workshop: setup guide
+#  AI coding agent workshop: setup guide
 
 In this workshop, each participant works on their own cloud Linux machine with **GitHub Codespaces**. You do not need to install Python, R or bioinformatics tools on your laptop. You only need a GitHub account and a web browser.
 
