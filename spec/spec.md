@@ -80,6 +80,45 @@ Save the figures to:
 - `task3/miami_grch38.png`
 - `task3/miami_grch38_chr19.png`
 
+## Annotated Miami plot extension
+
+Extend the GRCh38 Miami plot analysis with gene labels using these additional inputs:
+
+- `task3/CAS_GRCh38.tsv.gz`
+- `data/gwas/IHD.tsv.gz`
+- `data/annotation/gencode.v50.primary_assembly.genes.gtf.gz`
+
+Annotation requirements:
+
+- Parse the GENCODE GTF on **GRCh38**.
+- Use only rows with `feature == gene`.
+- Use only genes with `gene_type == protein_coding`.
+- Interpret GTF chromosome names with a `chr` prefix and normalize them to match the GWAS chromosome notation.
+- Interpret GTF `start` and `end` as **1-based inclusive** coordinates.
+
+Peak selection requirements:
+
+- For each study separately, select up to **six** variants with the smallest `p_value` values.
+- When considering multiple candidate variants from the same chromosome, selected variants on that chromosome must be at least **1 Mb apart** from each other, measured by absolute difference in base-pair position.
+- If fewer than six variants satisfy the spacing rule, label fewer than six peaks for that study.
+
+Gene labeling requirements:
+
+- Label each selected variant with the **nearest protein-coding gene on the same chromosome**.
+- If a variant overlaps a protein-coding gene interval, the gene distance is zero and that overlapping gene is the nearest gene.
+- The label text must clearly indicate which plotted peak it refers to.
+- Labels should be positioned to remain readable, with a visible connection from each label to its peak.
+
+Annotated plot output:
+
+- Save an annotated genome-wide figure to `task4/miami_grch38_annotated.png`.
+
+### Assumptions and decisions needing confirmation
+
+- If multiple protein-coding genes are tied for the same minimum distance to a peak, the implementation must choose one deterministically. A practical default is to choose the tied gene with the smallest genomic start coordinate, then the lexicographically smallest `gene_name` if still tied.
+- The prompt asks for one eventual annotated figure only. A practical interpretation is to annotate the genome-wide Miami plot, not to create an additional chromosome 19 annotated figure unless explicitly requested.
+- “Show which peak each refers to” can be satisfied with leader lines from label text to the peak and study-specific placement above the CAS half and below the IHD half.
+
 ## Code organization requirements
 
 Save reusable analysis code under `code/`.
