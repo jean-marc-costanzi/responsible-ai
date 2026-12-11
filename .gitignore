@@ -1,2 +1,5 @@
 # The workshop materials are a separate Git repository.
 /OBiWoW-2026-responsible-ai/
+__pycache__/
+OBiWoW-2026-responsible-ai/task3/CAS_GRCh38.tsv.gz
+OBiWoW-2026-responsible-ai/task3/CAS_unmapped.bed
