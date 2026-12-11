@@ -2,6 +2,11 @@
 
 Responsible Use of AI Coding Agents in Bioinformatics Research - Oslo Bioinformatics Workshop Week 2026
 
+## Materials
+
+See [wiki](https://github.com/ofrei-lab/OBiWoW-2026-responsible-ai/wiki/) for [agenda](https://github.com/ofrei-lab/OBiWoW-2026-responsible-ai/wiki/Agenda) and [workshop tasks](https://github.com/ofrei-lab/OBiWoW-2026-responsible-ai/wiki/Workshop-tasks).
+For slides, see [.pptx](https://github.com/ofrei-lab/OBiWoW-2026-responsible-ai/blob/main/docs/responsible-ai-workshop-slides-expanded-v8.pptx) or [.pdf](https://github.com/ofrei-lab/OBiWoW-2026-responsible-ai/blob/main/docs/responsible-ai-workshop-slides-expanded-v8.pdf)
+
 ## Registration
 
 See [About the workshop](docs/ABOUT.md) for workshop description, and register [here](https://www.mn.uio.no/bils/english/events/oslo-bioinfomatics-week/oslo-bioinformatics-workshop-week-2026/).
